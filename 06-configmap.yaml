@@ -1,7 +1,7 @@
 apiVersion: v1
 data:
   mapRoles: |
-    - rolearn: arn:aws:iam::744790409362:role/eksctl-roboshop-dev-nodegroup-robo-NodeInstanceRole-c0UlWMZN5cQn
+    - rolearn: arn:aws:iam::744790409362:role/eksctl-roboshop-dev-nodegroup-robo-NodeInstanceRole-gQ4JEsOMG8mi
       groups:
       - system:bootstrappers
       - system:nodes
@@ -15,4 +15,4 @@ kind: ConfigMap
 metadata:
   name: aws-auth
   namespace: kube-system
-  uid: 0b81c5e2-9795-4402-a87a-2d89e5360d0a
+  uid: a2d9884e-9786-42fb-9954-16a4a057e674
