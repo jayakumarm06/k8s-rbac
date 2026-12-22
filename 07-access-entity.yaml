@@ -9,7 +9,7 @@ metadata:
 
 accessConfig:
   bootstrapClusterCreatorAdminPermissions: false # default is true
-  authenticationMode: API_AND_CONFIG_MAP
+  authenticationMode: API_AND_CONFIG_MAP # aws_auth and API
   accessEntries:
   #Iam role
     - principalARN: arn:aws:iam::744790409362:role/roboshop-junior
