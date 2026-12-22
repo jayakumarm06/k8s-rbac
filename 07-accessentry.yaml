@@ -18,5 +18,4 @@ accessConfig:
     #     - roboshop-junior # groups can used to give permissions via RBAC
     - principalARN: arn:aws:iam::744790409362:user/ramesh
       type: STANDARD # optional Type
-      kubernetesUsername: # optional Kubernetes groups
-        - ramesh # groups can used to give permissions via RBAC
+      kubernetesUsername: ramesh # groups can used to give permissions via RBAC
