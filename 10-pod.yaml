@@ -4,7 +4,7 @@ metadata:
   name: awscli
   namespace: roboshop
 spec:
-  serviceAccountName: roboshop-mysql-parameter-reader
+  serviceAccountName: roboshop-mysql-parameter-reader-01"
   containers:
     - name: awscli
       image: amazon/aws-cli
